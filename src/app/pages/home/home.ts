@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { HeroComponent } from '../../components/hero/hero';
+import { Hero } from '../../components/hero/hero';
 import { Marquee } from '../../components/marquee/marquee';
 import { About } from '../../components/about/about';
 import { Services } from '../../components/services/services';
@@ -10,14 +10,14 @@ import { Contact } from '../../components/contact/contact';
   selector: 'app-home',
   standalone: true,
   imports: [
-    HeroComponent,
+    Hero,
     Marquee,
     About,
     Services,
     Projects,
     Contact
   ],
-  templateUrl: './home-page.component.html',
-  styleUrls: ['./home-page.component.css']
+  templateUrl: './home.html',
+  styleUrls: ['./home.css']
 })
 export class HomePageComponent {}

@@ -5,7 +5,7 @@ import { RouterLink } from '@angular/router';
   selector: 'app-navbar',
   standalone: true,
   imports: [RouterLink],
-  templateUrl: './navbar.component.html',
-  styleUrls: ['./navbar.component.css']
+  templateUrl: './navbar.html',
+  styleUrls: ['./navbar.css']
 })
-export class NavbarComponent {}
+export class Navbar {}
