@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Marquee } from './marquee';
+import { Core } from './core';
 
-describe('Marquee', () => {
-  let component: Marquee;
-  let fixture: ComponentFixture<Marquee>;
+describe('Core', () => {
+  let component: Core;
+  let fixture: ComponentFixture<Core>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Marquee]
+      imports: [Core]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Marquee);
+    fixture = TestBed.createComponent(Core);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

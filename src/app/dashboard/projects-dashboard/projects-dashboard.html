@@ -1,0 +1,53 @@
+<div class="p-6 bg-gray-900 text-white rounded">
+<h2 class="text-2xl font-bold mb-4">Manage Projects</h2>
+
+
+<div class="mb-6 p-4 bg-gray-800 rounded">
+<h3 class="text-lg font-semibold mb-2">{{ editMode ? 'Edit Project' : 'Add Project' }}</h3>
+
+
+<input [(ngModel)]="newProject.title" placeholder="Title"
+class="w-full p-2 rounded bg-gray-700 mb-2" />
+
+
+<input [(ngModel)]="newProject.image" placeholder="Image URL"
+class="w-full p-2 rounded bg-gray-700 mb-2" />
+
+
+<input [(ngModel)]="newProject.github" placeholder="GitHub URL"
+class="w-full p-2 rounded bg-gray-700 mb-2" />
+
+
+<input [(ngModel)]="newProject.demo" placeholder="Live Demo URL"
+class="w-full p-2 rounded bg-gray-700 mb-2" />
+
+
+<textarea [(ngModel)]="newProject.description" placeholder="Description"
+class="w-full p-2 rounded bg-gray-700 mb-2"></textarea>
+
+
+<button *ngIf="!editMode" (click)="create()"
+class="w-full py-2 bg-green-600 rounded">Add Project</button>
+
+
+<button *ngIf="editMode" (click)="update()"
+class="w-full py-2 bg-blue-600 rounded">Update Project</button>
+</div>
+
+
+<div>
+<h3 class="text-xl font-semibold mb-4">Existing Projects</h3>
+
+
+<div *ngFor="let p of projects" class="p-4 bg-gray-800 rounded mb-3">
+<h4 class="text-lg font-bold mb-1">{{ p.title }}</h4>
+<p>{{ p.description }}</p>
+
+
+<div class="mt-2 flex gap-2">
+<button (click)="startEdit(p)" class="px-3 py-1 bg-blue-600 rounded">Edit</button>
+<button (click)="delete(p._id)" class="px-3 py-1 bg-red-600 rounded">Delete</button>
+</div>
+</div>
+</div>
+</div>

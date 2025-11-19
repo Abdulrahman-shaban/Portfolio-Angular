@@ -1,0 +1,13 @@
+<div class="min-h-screen flex">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-gray-900 text-white p-4 space-y-4">
+    <a routerLink="about">About</a><br>
+    <a routerLink="services">Services</a><br>
+    <a routerLink="projects">Projects</a>
+  </aside>
+
+  <!-- Dashboard Pages -->
+  <main class="flex-1 p-6 bg-gray-100">
+    <router-outlet></router-outlet>
+  </main>
+</div>
